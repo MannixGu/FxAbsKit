@@ -16,8 +16,8 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "abs",
-            url: "https://github.com/MannixGu/FxAbsKit/releases/download/1.1.1/abs.xcframework_1.1.1.zip",
-            checksum: "10c140cceb0d696200fe1ec245ab8853ddf5b2c486efb5bfa5ab5715236259fe"
+            url: "https://github.com/MannixGu/FxAbsKit/releases/download/17.17.1-dev.4/abs.xcframework_17.17.1-dev.4.zip",
+            checksum: "d9d06766f9e6e029e87899ec643daeba36cca6ef143193310d569bf10ab84ebc"
         ),
     ]
 )
